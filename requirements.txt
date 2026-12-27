@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+opencv-python
+torch
+torchvision
+transformers
+ultralytics
+lightgbm
+rtmlib
+onnxruntime
